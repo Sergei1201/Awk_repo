@@ -1,6 +1,7 @@
 #!/usr/bin/awk -f
 
-# A script which generates a histogram of random numbers between 0 and 100, grouped into ranges of 10 (0-9, 10-19 and so on) and outputs both the actual cont and the percentage
+# A script which generates a histogram of random numbers between 0 and 100, grouped into ranges of 10 (0-9, 10-19 and so on) and outputs both the actual count and the percentage
+# The script used to populate this script with data: awk 'BEGIN {for(i=1;i<200;i++) print int(101*rand())}' | awk -f histo.awk
 
 BEGIN {
         # Counter initialization
